@@ -72,8 +72,6 @@ python main.py
 
 ## Screenshot Hasil Eksekusi
 
-> Ganti dengan screenshot milikmu.
-
 ### Soal 1
 ![Soal 1](screenshots/soal1.png)
 
